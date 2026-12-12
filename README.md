@@ -4,14 +4,8 @@
 
 <br/>
 
-<div align="center">
-  <a href="https://steamcommunity.com">
-    <img src="https://shields.io" alt="Steam" />
-  </a>
-  <a href="https://vk.ru">
-    <img src="https://shields.io" alt="VK" />
-  </a>
-  <a href="https://t.me">
-    <img src="https://shields.io" alt="Telegram" />
-  </a>
-</div>
+<p align="center">
+  <b><a href="https://steamcommunity.com/id/evanki11ed">STEAM</a></b> &nbsp;//&nbsp;
+  <b><a href="https://vk.ru/evan.ki11ed">VK</a></b> &nbsp;//&nbsp;
+  <b><a href="https://magistraaaaal.t.me">TELEGRAM</a></b>
+</p>
